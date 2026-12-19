@@ -1,8 +1,8 @@
 # Hi, I'm Himanshu 👋
 
-I build **small language models, AI evaluation tooling, and fast developer utilities**.
+1st-year B.Tech CSE (AI & Data Science) student in India building **small language models, AI evaluation tooling, and fast developer utilities**.
 
-Currently open to **paid remote internships, part-time contracts, and freelance work** (AI/ML, fine-tuning & RAG data curation, Python/Go backends, React, or Android/Kotlin). Based in India (IST, async-friendly).
+Currently open to **paid remote internships, part-time contracts, and freelance work** (AI/ML, fine-tuning & RAG data curation, Python/Go backends, React, or Android/Kotlin). Based in Uttar Pradesh, India (IST, async-friendly).
 
 ---
 
@@ -35,5 +35,7 @@ Currently open to **paid remote internships, part-time contracts, and freelance 
 
 ### 📬 Contact
 
+- Email: [novachrono.ai@gmail.com](mailto:novachrono.ai@gmail.com)
+- Portfolio: [novachrono-portfolio.vercel.app](https://novachrono-portfolio.vercel.app/)
 - Hugging Face: [huggingface.co/NovachronoAI](https://huggingface.co/NovachronoAI)
 - GitHub: [github.com/novachrono09](https://github.com/novachrono09)
