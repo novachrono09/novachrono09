@@ -35,7 +35,7 @@ Currently open to **paid remote internships, part-time contracts, and freelance 
 
 ### 📬 Contact
 
-- Email: [novachrono.ai@gmail.com](mailto:novachrono.ai@gmail.com)
+- Email: [novachrono.in@gmail.com](mailto:novachrono.in@gmail.com)
 - Portfolio: [novachrono-portfolio.vercel.app](https://novachrono-portfolio.vercel.app/)
 - Hugging Face: [huggingface.co/NovachronoAI](https://huggingface.co/NovachronoAI)
 - GitHub: [github.com/novachrono09](https://github.com/novachrono09)
